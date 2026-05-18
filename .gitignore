@@ -1,0 +1,6 @@
+.streamlit/secrets.toml
+.ffmpeg/
+__pycache__/
+*.pyc
+*.log
+audio.wav
